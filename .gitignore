@@ -1,0 +1,6 @@
+# Keep Devpost submission copy local; do not publish it to the repository.
+DEVPOST.md
+
+# Operating-system files
+.DS_Store
+Thumbs.db
